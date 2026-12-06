@@ -16,6 +16,22 @@ const config = {
     defaultLocale: 'en',
     locales: ['en'],
   },
+  plugins: [
+    [
+      './kit/plugin.js',
+      {
+        glyph: 'tm',
+        name: 'Tekmetric MCP',
+        links: [
+          {href: '/', label: 'Docs', keep: true},
+          {href: 'https://github.com/beetlebugorg/tekmetric-mcp', label: 'GitHub'},
+        ],
+        sibs: [
+        ],
+      },
+    ],
+  ],
+
   presets: [
     [
       'classic',

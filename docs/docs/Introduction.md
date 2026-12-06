@@ -5,7 +5,7 @@ slug: /
 
 <div style={{marginBottom: '2rem', display: 'flex', alignItems: 'center', gap: '1rem'}}>
   <img src="/tekmetric-mcp/img/robot.png" alt="Tekmetric MCP Robot" style={{width: '120px', height: '120px'}} />
-  <h1 style={{margin: 0, fontSize: '2.5rem'}}>Tekmetric MCP Server</h1>
+  <h1 style={{margin: 0, fontSize: 'var(--fs-h1)', lineHeight: 'var(--lh-head)'}}>Tekmetric MCP Server</h1>
 </div>
 
 # Introduction
