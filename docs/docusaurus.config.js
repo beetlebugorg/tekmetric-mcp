@@ -16,6 +16,23 @@ const config = {
     defaultLocale: 'en',
     locales: ['en'],
   },
+  plugins: [
+    [
+      './kit/plugin.js',
+      {
+        menuUrl: 'https://beetlebug.org/tekmetric-mcp/',
+        glyph: 'tm',
+        name: 'Tekmetric MCP',
+        links: [
+          {href: '/', label: 'Docs', keep: true},
+          {href: '/installation/', label: 'Install'},
+          {href: '/tools/', label: 'Tools'},
+          {href: 'https://github.com/beetlebugorg/tekmetric-mcp', label: 'GitHub'},
+        ],
+      },
+    ],
+  ],
+
   presets: [
     [
       'classic',
@@ -34,6 +51,7 @@ const config = {
     ],
   ],
   themeConfig: ({
+    colorMode: {respectPrefersColorScheme: true},
     image: 'img/tekmetric-mcp.jpg',
     navbar: {
       title: 'Tekmetric MCP Server',
