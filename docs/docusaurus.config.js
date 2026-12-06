@@ -20,6 +20,7 @@ const config = {
     [
       './kit/plugin.js',
       {
+        menu: {url: 'https://beetlebug.org/tekmetric-mcp/', glyph: 'tm', name: 'Tekmetric MCP', note: 'Shop data in Claude'},
         glyph: 'tm',
         name: 'Tekmetric MCP',
         links: [
